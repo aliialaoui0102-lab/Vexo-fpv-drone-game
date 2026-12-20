@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>VEXO — FPV Drone Simulator</title>
+
+    <!-- VEXO Logo -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Game View -->
+    <canvas id="view"></canvas>
+
+    <!-- On-Screen Display -->
+    <div id="osd" class="hidden">
+
+        <div id="timer">00:00.0</div>
+
+        <div id="gates"></div>
+
+        <div id="bat">
+            <span>16.4V</span>
+            <div class="bar">
+                <i id="batfill"></i>
+            </div>
+        </div>
+
+        <canvas id="horizon" width="260" height="260"></canvas>
+
+        <div id="left">
+            <b id="spd">0</b> km/h<br>
+            <b id="alt">0</b> m
+        </div>
+
+        <div id="right">
+            <span id="mode">ACRO</span> ·
+            <span id="pad">KEYBOARD</span><br>
+            <span id="ammo"></span>
+        </div>
+
+        <div id="toast"></div>
+
+    </div>
+
+    <!-- Main Menu -->
+    <div id="menu">
+
+        <div class="brand">
+            <img id="logo" src="logo.png" alt="VEXO Logo">
+            <h1>VEXO</h1>
+        </div>
+
+        <p class="sub">Choose your drone</p>
+
+        <div id="cards"></div>
+
+        <div class="row">
+            <button id="mission">
+                Mission: clear the area
+            </button>
+
+            <button id="free" class="alt">
+                Free flight
+            </button>
+        </div>
+
+        <p id="padstate">
+            Connect a controller and move a stick to detect it.
+        </p>
+
+        <!-- Controls -->
+        <div class="keys">
+
+            <p>
+                <b>Controller (Mode 2)</b>
+                Left stick throttle + yaw ·
+                Right stick pitch + roll ·
+                RB / RT / X drop grenade ·
+                Y flight mode · A restart
+            </p>
+
+            <p>
+                <b>Keyboard</b>
+                W/S throttle ·
+                A/D yaw ·
+                Arrows pitch/roll ·
+                G or Space grenade ·
+                M mode ·
+                R restart ·
+                Esc menu
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- End Screen -->
+    <div id="end" class="hidden">
+
+        <h2 id="endtitle"></h2>
+
+        <p id="endtext"></p>
+
+        <button id="again">
+            Fly again
+        </button>
+
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="three.min.js"></script>
+    <script src="game.js"></script>
+
+</body>
+</html>
