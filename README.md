@@ -3,10 +3,10 @@
 A first-person drone flying game.
 
 ## How to play
-Open index.html in your browser.
+Open https://vexofvp.netlify.app/ in your browser.
 
 ## Controls
-(add your controls here)
+you can use a controller or wth WASD and arrows
 
 ## Made by
 aliialaoui0102-lab
